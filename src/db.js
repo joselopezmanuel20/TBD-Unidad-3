@@ -8,9 +8,9 @@ import {
 } from "./config.js";
 
 export const pool = new pg.Pool({
-  user: DB_USER,
-  host: DB_HOST,
-  password: DB_PASSWORD,
-  database: DB_DATABASE,
-  port: DB_PORT,
-});
+  user: "postgres",
+  host: "localhost",
+  password: "postgres",
+  database: "nodepg",
+  port: "5432"
+})
